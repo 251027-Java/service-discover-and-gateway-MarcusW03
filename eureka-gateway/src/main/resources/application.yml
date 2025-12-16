@@ -6,9 +6,6 @@ spring:
     name: eureka-gateway
   cloud:
     gateway:
-      discovery:
-        locator:
-          enabled: false
       routes:
         - id: my-client
           uri: lb://my-client
